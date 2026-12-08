@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TAG Tracker - Supervision</title>
+
+<link rel="stylesheet" type="text/css" href="style-variable.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header class="header">
+
+   
+
+    <div class="header-right">
+
+        <div class="badge-user">
+            👤 Opérateur
+        </div>
+
+        <div class="badge-plc">
+            🟢 Automate connecté
+        </div>
+
+    </div>
+
+</header>
+
+<section class="machine-info">
+
+    <div class="info">
+        <span>Automate</span>
+        <h3>Automate XX</h3>
+    </div>
+
+    <div class="info">
+        <span>Adresse IP</span>
+        <h3>XXX.XXX.X.XX</h3>
+    </div>
+
+    <div class="info">
+        <span>Port</span>
+        <h3>XXX</h3>
+    </div>
+
+    <div class="info">
+        <span>Protocole</span>
+        <h3>Modbus TCP</h3>
+    </div>
+
+</section>
+
+<section class="main-grid">
+
+    <div class="variable-card">
+
+        <h2>Variables à surveiller</h2>
+
+        <input
+        type="text"
+        placeholder="Nom variable">
+
+        <input
+        type="text"
+        placeholder="Adresse Modbus">
+
+        <select>
+
+            <option>Booléen</option>
+            <option>Integer</option>
+            <option>Float</option>
+
+        </select>
+
+        <button>
+            Ajouter la variable
+        </button>
+
+    </div>
+
+    <div class="graph-card">
+
+        <h2>État temps réel</h2>
+
+        <canvas id="realtimeChart"></canvas>
+
+    </div>
+
+</section>
+
+<section class="table-card">
+
+    <h2>Variables surveillées</h2>
+
+    <table>
+
+        <thead>
+
+        <tr>
+
+            <th>Nom</th>
+            <th>Adresse</th>
+            <th>Type</th>
+            <th>Valeur</th>
+            <th>Etat</th>
+
+        </tr>
+
+        </thead>
+
+        <tbody>
+
+        <tr>
+
+            <td>Pompe_1</td>
+            <td>Coil00001</td>
+            <td>Booléen</td>
+            <td>1</td>
+            <td class="green">ON</td>
+
+        </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<script>
+
+new Chart(
+document.getElementById("realtimeChart"),
+{
+type:'line',
+
+data:{
+labels:['0','1','2','3','4','5','6'],
+datasets:[{
+label:'Etat',
+data:[1,0,1,1,0,1,1],
+borderColor:'#26a0ff',
+backgroundColor:'rgba(38,160,255,0.2)',
+fill:true
+}]
+}
+}
+);
+
+</script>
+
+</body>
+</html>

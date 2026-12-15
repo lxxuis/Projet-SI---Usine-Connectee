@@ -24,7 +24,8 @@ Notre équipe se compose de 2 personnes :
 | Historique | L’API permet d’enregistrer une mesure et de relire les mesures par date décroissante. La collecte périodique reste à réaliser. Le graphique de l’interface utilise des données de démonstration et charge Chart.js depuis Internet. |
 
 
-                                                      Démarrer sur Windows
+                                                          Prérequis
+Démarrer sur Windows
                                                     
 Prévoir Node.js 22.12 ou ultérieur, npm et une instance MariaDB démarrée. L’automate est nécessaire uniquement pour tester la lecture terrain.
 1. Ouvrir PowerShell dans le dossier contenant package.json, puis installer les dépendances et créer la configuration locale.

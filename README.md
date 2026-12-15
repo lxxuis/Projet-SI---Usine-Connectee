@@ -24,6 +24,11 @@ Notre équipe se compose de 2 personnes :
 | Historique | L’API permet d’enregistrer une mesure et de relire les mesures par date décroissante. La collecte périodique reste à réaliser. Le graphique de l’interface utilise des données de démonstration et charge Chart.js depuis Internet. |
 
 
+                                                        Architecture 
+
+{Schéma architecture}
+
+
                                                           Prérequis
 Démarrer sur Windows
                                                     
